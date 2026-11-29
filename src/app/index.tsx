@@ -10,7 +10,8 @@ export default function index() {
       <Link href="/counter" style={styles.link}>2. Counter</Link>
       <Link href="/greet" style={styles.link}>3. Greet Textinput</Link>
       <Link href="/student" style={styles.link}>4. student List</Link>
-      <Link href="/studentapi" style={styles.link}>4. student จาก API</Link>
+      <Link href="/studentapi" style={styles.link}>5. student จาก API</Link>
+      <Link href="/profile" style={styles.link}>6. My Profile</Link>
     </View>
   )
 }
