@@ -1,6 +1,5 @@
-import { StyleSheet, Text, View } from 'react-native'
-import React from 'react'
 import { Link } from 'expo-router';
+import { StyleSheet, Text, View } from 'react-native';
 
 export default function index() {
   return (
@@ -12,6 +11,7 @@ export default function index() {
       <Link href="/student" style={styles.link}>4. student List</Link>
       <Link href="/studentapi" style={styles.link}>5. student จาก API</Link>
       <Link href="/profile" style={styles.link}>6. My Profile</Link>
+      <Link href="/calc" style={styles.link}>7. Calculator</Link>
     </View>
   )
 }
