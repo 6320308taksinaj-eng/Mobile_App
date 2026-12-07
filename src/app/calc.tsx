@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { StyleSheet, Text, TextInput, View } from "react-native";
 
-// ฟังก์ชันคำนวณราคาสินค้า
+// คำนวณราคาสินค้า
 const calculateTotal = (price: number, quantity: number): number => {
   return price * quantity;
 };
@@ -52,7 +52,6 @@ const Calc = () => {
         onChangeText={setQuantity}
       />
 
-      {/* แสดงผลลัพธ์ */}
       {!isValid ? (
         <Text style={styles.warning}>กรุณากรอกราคาและจำนวน</Text>
       ) : (
