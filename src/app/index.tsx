@@ -3,15 +3,18 @@ import { StyleSheet, Text, View } from 'react-native';
 
 export default function index() {
   return (
+    // เปลี่ยน Viwe <ScollView ContentContainerStyle={styles.container}> หากต้องการให้เลื่อนหน้าจอได้ หากเลื่อนหน้าจอไม่ไป
+  
     <View style={styles.container}>
       <Text style={styles.title}>Example this days</Text>
       <Link href="/hello" style={styles.link}>1. Hello Native</Link>
       <Link href="/counter" style={styles.link}>2. Counter</Link>
       <Link href="/greet" style={styles.link}>3. Greet Textinput</Link>
-      <Link href="/student" style={styles.link}>4. student List</Link>
-      <Link href="/studentapi" style={styles.link}>5. student จาก API</Link>
+      <Link href="/list" style={styles.link}>4. Student List</Link>
+      <Link href="/studentapi" style={styles.link}>5. Student API</Link>
       <Link href="/profile" style={styles.link}>6. My Profile</Link>
       <Link href="/calc" style={styles.link}>7. Calculator</Link>
+      <Link href="/recipes" style={styles.link}>8. Recipe List [FlatList]</Link>
     </View>
   )
 }
