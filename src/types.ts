@@ -10,11 +10,11 @@ export type Recipe = {
     mealType: string[];
 };
 
-export type products = {
-    id: number;
-    title: string;
-    price: number;
-    categoty: string;
-    rating: number;
-    thumbnail: string[]; 
+export interface Product {
+  id: number;
+  title: string;
+  price: number;
+  category: string;
+  rating: number;
+  thumbnail: string;
 }

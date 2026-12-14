@@ -1,10 +1,9 @@
 import { useEffect, useState } from "react";
-import { ActivityIndicator, FlatList, Image, StyleSheet, Text, View,
-} from "react-native";
-import { products } from "@/types";
+import {ActivityIndicator,FlatList,Image,StyleSheet,Text,View,} from "react-native";
+import { Product } from "@/types";
 
 export default function Products() {
-  const [products, setProducts] = useState<products[]>([]);
+  const [products, setProducts] = useState<Product[]>([]);
   const [loading, setLoading] = useState<boolean>(true);
   const [error, setError] = useState<string>("");
 
@@ -56,7 +55,7 @@ export default function Products() {
         <View style={styles.card}>
           <Image source={{ uri: item.thumbnail }} style={styles.image} />
           <View style={styles.body}>
-            <Text style={styles.category}>{item.categoty}</Text>
+            <Text style={styles.category}>{item.category}</Text>
             <Text style={styles.title}>{item.title}</Text>
             <View style={styles.footer}>
               <Text style={styles.price}>${item.price}</Text>
