@@ -9,3 +9,12 @@ export type Recipe = {
     cookTimeMinutes: number;
     mealType: string[];
 };
+
+export type products = {
+    id: number;
+    title: string;
+    price: number;
+    categoty: string;
+    rating: number;
+    thumbnail: string[]; 
+}
